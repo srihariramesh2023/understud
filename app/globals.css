@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,500;1,400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F7F6F3;
+  --surface: #FFFFFF;
+  --border: #E4E2DC;
+  --text: #1C1B18;
+  --muted: #7A7870;
+  --accent: #6B5FE6;
+  --accent-bg: #EEECED;
+  --accent-dark: #4A3FBF;
+  --teal: #1D9E75;
+  --teal-bg: #E1F5EE;
+  --amber: #BA7517;
+  --amber-bg: #FAEEDA;
+  --coral: #C94E2C;
+  --coral-bg: #FAECE7;
+  --font: 'Inter', sans-serif;
+  --font-display: 'Lora', serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font); background: var(--bg); color: var(--text); min-height: 100vh; font-size: 15px; line-height: 1.6; }
+
+/* LANDING */
+.logo { font-family: var(--font-display); font-size: 28px; font-weight: 500; letter-spacing: -0.5px; }
+.logo span { color: var(--accent); }
+.hero-title { font-family: var(--font-display); font-size: 36px; font-weight: 500; line-height: 1.2; letter-spacing: -0.5px; }
+.hero-title em { font-style: italic; color: var(--accent); }
+
+/* CHAT */
+.ai-bubble { background: var(--surface); border: 1px solid var(--border); color: var(--text); border-radius: 4px 14px 14px 14px; padding: 10px 14px; font-size: 14px; line-height: 1.7; }
+.user-bubble { background: var(--accent); color: white; border-radius: 14px 4px 14px 14px; padding: 10px 14px; font-size: 14px; line-height: 1.7; }
+.ai-avatar { background: var(--accent-bg); color: var(--accent); width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; flex-shrink: 0; }
+.user-avatar { background: var(--border); color: var(--muted); width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; flex-shrink: 0; }
+
+/* TYPING */
+.typing-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); animation: bounce 0.9s infinite; display: inline-block; }
+.typing-dot:nth-child(2) { animation-delay: 0.15s; }
+.typing-dot:nth-child(3) { animation-delay: 0.3s; }
+@keyframes bounce { 0%,60%,100%{transform:translateY(0)} 30%{transform:translateY(-5px)} }
+
+/* CONCEPT CHIPS */
+.mastery-0 { background: var(--coral-bg); color: var(--coral); }
+.mastery-1 { background: var(--amber-bg); color: var(--amber); }
+.mastery-2 { background: var(--teal-bg); color: var(--teal); }
+.mastery-3 { background: #EAF3DE; color: #3B6D11; }
